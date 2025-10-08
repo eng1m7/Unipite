@@ -1,62 +1,73 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Unipite-login</title>
-    <link rel="stylesheet" href="style.css">
-    
+    <title>UNIBITE - Create New Account</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
 <body>
-    <div class="login">
-        
-        <form class="container">
-            <h1 class="login-title">Login</h1>
-            <div class="login-cont">
-
-
-            <div class="login-box">
-
-
-            <i class='bx  bx-user'  ></i> 
-            <div class="login-box-input">
-                <input type="text" class="login-input"  id="login-username" >
-                <label for="login-username" class="lable" >username</label>
-                </div>
+    <div class="container">
+        <div class="intro-panel">
+            <div class="Logo">
+    
+    <p>UNIBITE</p>
+</div>
+            
+            <div class="welcome-message">
+                <h2>Welcome to UNIBITE</h2>
+                <p>Join Us Now!</p>
             </div>
-
-
-                
-
-                <div class="login-box">
-
-
-            <i class='bx  bx-lock'></i> 
-            <div class="login-box-input">
-                <input type="password" class="login-input"  id="login-pass" >
-                <label for="login-pass" class="lable" >password</label>
-                <i class="fa-regular fa-eye-slash"></i>
-                </div>
-                
-         </div>
-
-           <button class="button">Login</button>
-
-           <div>
-            <p class="register">
-                Don't have an account? <a href="#">Register</a>
-            </p>
-           </div>
-         
-         </div>
-        </form>
-        
-
-
+        </div>
+        <div class="signup-panel">
+            
+            <div class="signup-form-container">
+                <h3>Create New Account</h3>
+                <form id="signup-form">
+                    <div class="input-group">
+                        <label for="full-name">Full Name</label>
+                        <input type="text" id="full-name" placeholder="Enter your Full Name">
+                    </div>
+                    <div class="input-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="e.g., someone@email.com">
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="password">Password</label>
+                        <div class="password-container">
+                            <input type="password" id="password" placeholder="Enter your Password">
+                            <i class="fas fa-eye" id="togglePassword"></i>
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label for="confirm-password">Confirm Password</label>
+                        <div class="password-container">
+                            <input type="password" id="confirm-password" placeholder="Confirm your Password">
+                            <i class="fas fa-eye" id="toggleConfirmPassword"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="terms-checkbox">
+                        <input type="checkbox" id="terms-agree">
+                        <label for="terms-agree">I agree with the <a href="#">Terms of services and Privacy Policy</a></label>
+                    </div>
+                    <button type="submit" class="signup-btn">Sign Up</button>
+                    <p class="or-text">Or</p>
+                    <div class="social-login">
+                        <button type="button" class="google-btn">
+                            <i class="fab fa-google"></i> Login with Google
+                        </button>
+                        <button type="button" class="facebook-btn">
+                            <i class="fab fa-facebook-f"></i> Login with Facebook
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
     </div>
     <script src="script.js"></script>
-   
 </body>
 </html>
