@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>UniBite | المنيو</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f7f7f7;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #003366;
+      color: white;
+      padding: 15px 20px;
+      font-size: 22px;
+      text-align: center;
+    }
+
+    .tabs {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      background-color: #eee;
+      padding: 10px;
+    }
+
+    .tab {
+      background-color: #ccc;
+      color: #000;
+      padding: 10px 16px;
+      border-radius: 20px;
+      margin: 5px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .tab.active {
+      background-color: #003366;
+      color: #fff;
+    }
+
+    .menu-section {
+      max-width: 600px;
+      margin: 20px auto;
+      padding: 0 15px;
+    }
+
+    .menu-item {
+      background-color: #fff;
+      border-radius: 10px;
+      padding: 15px;
+      margin-bottom: 15px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .menu-details {
+      max-width: 75%;
+    }
+
+    .menu-details h4 {
+      margin: 0 0 5px;
+      color: #003366;
+    }
+
+    .price {
+      color: #666;
+      font-size: 15px;
+    }
+
+    .add-btn {
+      background-color: #ffcc00;
+      border: none;
+      border-radius: 20px;
+      padding: 10px 20px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<header>UniBite 🍔</header>
+
+<div class="tabs">
+  <div class="tab active">🍽 الوجبات الرئيسية</div>
+  <div class="tab">🥗 سلطات</div>
+  <div class="tab">🍰 الحلى</div>
+  <div class="tab">🥤 مشروبات</div>
+</div>
+
+<div class="menu-section">
+  <!-- الوجبات الرئيسية -->
+  <div class="menu-item">
+    <div class="menu-details">
+      <h4>برجر</h4>
+      <p class="price">١٠ ريال</p>
+    </div>
+    <button class="add-btn">إضافة</button>
+  </div>
+
+  <div class="menu-item">
+    <div class="menu-details">
+      <h4>بيتزا</h4>
+      <p class="price">١٥ ريال</p>
+    </div>
+    <button class="add-btn">إضافة</button>
+  </div>
+
+  <div class="menu-item">
+    <div class="menu-details">
+      <h4>باستا</h4>
+      <p class="price">١٥ ريال</p>
+    </div>
+    <button class="add-btn">إضافة</button>
+  </div>
+
+  <div class="menu-item">
+    <div class="menu-details">
+      <h4>فيليه دجاج</h4>
+      <p class="price">١٥ ريال</p>
+    </div>
+    <button class="add-btn">إضافة</button>
+  </div>
+
+  <div class="menu-item">
+    <div class="menu-details">
+      <h4>فيليه لحم</h4>
+      <p class="price">١٧ ريال</p>
+    </div>
+    <button class="add-btn">إضافة</button>
+  </div>
+
+  <!-- سلطات -->
+  <div class="menu-item">
+    <div class="menu-details">
+      <h4>سلطة فتوش</h4>
+      <p class="price">٧ ريال</p>
+    </div>
+    <button class="add-btn">إضافة</button>
+  </div>
+
+  <div class="menu-item">
+    <div class="menu-details">
+      <h4>سلطة تبولة</h4>
+      <p class="price">٥ ريال</p>
+    </div>
+    <button class="add-btn">إضافة</button>
+  </div>
+
+  <!-- الحلى -->
+  <div class="menu-item">
+    <div class="menu-details">
+      <h4>كيك شوكليت</h4>
+      <p class="price">٥ ريال</p>
+    </div>
+    <button class="add-btn">إضافة</button>
+  </div>
+
+  <div class="menu-item">
+    <div class="menu-details">
+      <h4>كيك فانيلا</h4>
+      <p class="price">٣ ريال</p>
+    </div>
+    <button class="add-btn">إضافة</button>
+  </div>
+
+  <!-- المشروبات -->
+  <div class="menu-item">
+    <div class="menu-details">
+      <h4>موية</h4>
+      <p class="price">١ ريال</p>
+    </div>
+    <button class="add-btn">إضافة</button>
+  </div>
+
+  <div class="menu-item">
+    <div class="menu-details">
+      <h4>بيبسي</h4>
+      <p class="price">٣ ريال</p>
+    </div>
+    <button class="add-btn">إضافة</button>
+  </div>
+<div class="menu-item">
+    <div class="menu-details">
+      <h4>عصير برتقال</h4>
+      <p class="price">١٠ ريال</p>
+    </div>
+    <button class="add-btn">إضافة</button>
+  </div>
+</div>
+
+</body>
+</html>
